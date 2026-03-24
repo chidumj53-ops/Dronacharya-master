@@ -1,0 +1,10 @@
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+__pycache__/
+flask_session/
+*.pyc
+.env
+database.db

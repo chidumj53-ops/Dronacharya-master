@@ -1,0 +1,501 @@
+cutoff,institute,branch,exam,state
+115,Bihar School of Engineering 1,Artificial Intelligence,CET,Kerala
+112,Haryana Institute of Engineering & Technology 2,Data Science,CET,Kerala
+109,Kerala National Institute of Technology 3,Computer Science,CET,Uttar Pradesh
+147,Maharashtra National Institute of Technology 4,Information Technology,JEE,Madhya Pradesh
+126,Chhattisgarh Institute of Technology 5,Civil,CET,Delhi
+135,Assam College of Engineering 6,Civil,CET,Assam
+94,Telangana Institute of Engineering & Technology 7,Data Science,JEE,Haryana
+150,Delhi Institute of Technology 8,Electrical,CET,Karnataka
+107,Delhi Institute of Technology 9,Computer Science,CET,Uttar Pradesh
+96,Uttar Pradesh National Institute of Technology 10,Artificial Intelligence,CET,Telangana
+83,Telangana University of Technology 11,Computer Science,JEE,West Bengal
+84,Tamil Nadu Engineering College 12,Computer Science,CET,Odisha
+109,Haryana College of Engineering 13,Information Technology,CET,Punjab
+127,Chhattisgarh Institute of Engineering & Technology 14,Information Technology,JEE,Telangana
+99,Bihar Engineering College 15,Artificial Intelligence,JEE,Rajasthan
+99,Assam University of Technology 16,Mechanical,JEE,Punjab
+86,Madhya Pradesh National Institute of Technology 17,Civil,CET,Odisha
+90,Madhya Pradesh Institute of Engineering & Technology 18,Electrical,CET,Kerala
+110,Karnataka School of Engineering 19,Civil,CET,Uttar Pradesh
+74,Karnataka Engineering College 20,Artificial Intelligence,CET,Maharashtra
+130,Madhya Pradesh University of Technology 21,Computer Science,CET,Maharashtra
+133,Haryana Engineering College 22,Civil,JEE,Gujarat
+108,Uttar Pradesh National Institute of Technology 23,Electronics,CET,Kerala
+129,West Bengal University of Technology 24,Artificial Intelligence,CET,Chhattisgarh
+146,Punjab Institute of Engineering & Technology 25,Computer Science,CET,Maharashtra
+92,Tamil Nadu National Institute of Technology 26,Electronics,JEE,Tamil Nadu
+88,Odisha Institute of Technology 27,Artificial Intelligence,JEE,Haryana
+112,Madhya Pradesh Engineering College 28,Electrical,CET,Tamil Nadu
+102,Delhi Engineering College 29,Artificial Intelligence,CET,Odisha
+132,Delhi Institute of Engineering & Technology 30,Computer Science,CET,Maharashtra
+132,Odisha Engineering College 31,Artificial Intelligence,CET,Maharashtra
+143,Tamil Nadu Engineering College 32,Electrical,CET,Assam
+104,Bihar Institute of Technology 33,Computer Science,CET,Rajasthan
+91,Delhi Institute of Engineering & Technology 34,Electronics,JEE,Telangana
+122,Tamil Nadu National Institute of Technology 35,Mechanical,CET,Maharashtra
+106,Madhya Pradesh Engineering College 36,Mechanical,JEE,West Bengal
+148,Maharashtra College of Engineering 37,Civil,CET,Madhya Pradesh
+119,Maharashtra University of Technology 38,Computer Science,CET,Uttar Pradesh
+104,Rajasthan Institute of Technology 39,Electronics,CET,Karnataka
+76,Karnataka Engineering College 40,Artificial Intelligence,CET,Assam
+132,Chhattisgarh National Institute of Technology 41,Artificial Intelligence,JEE,Odisha
+134,West Bengal Institute of Engineering & Technology 42,Electronics,JEE,Odisha
+123,Uttar Pradesh Engineering College 43,Electronics,CET,Chhattisgarh
+124,Rajasthan National Institute of Technology 44,Electronics,JEE,Delhi
+90,Tamil Nadu University of Technology 45,Data Science,CET,Delhi
+140,Chhattisgarh National Institute of Technology 46,Data Science,CET,Karnataka
+131,Chhattisgarh College of Engineering 47,Artificial Intelligence,CET,Tamil Nadu
+131,Karnataka Institute of Engineering & Technology 48,Information Technology,CET,Telangana
+134,Uttar Pradesh Engineering College 49,Civil,JEE,Andhra Pradesh
+144,Delhi Institute of Engineering & Technology 50,Civil,JEE,Punjab
+139,Punjab College of Engineering 51,Information Technology,JEE,Madhya Pradesh
+96,Haryana National Institute of Technology 52,Information Technology,CET,Telangana
+83,Haryana School of Engineering 53,Electronics,JEE,Odisha
+106,Tamil Nadu Institute of Engineering & Technology 54,Computer Science,JEE,Delhi
+110,Uttar Pradesh School of Engineering 55,Civil,CET,Kerala
+150,Karnataka Institute of Technology 56,Mechanical,JEE,Rajasthan
+88,Odisha School of Engineering 57,Data Science,CET,Maharashtra
+122,Andhra Pradesh Institute of Engineering & Technology 58,Civil,CET,Maharashtra
+120,Karnataka School of Engineering 59,Computer Science,CET,Punjab
+87,Kerala National Institute of Technology 60,Civil,CET,Punjab
+144,Delhi Engineering College 61,Mechanical,JEE,Andhra Pradesh
+100,Madhya Pradesh University of Technology 62,Artificial Intelligence,CET,Gujarat
+142,Karnataka National Institute of Technology 63,Computer Science,CET,Telangana
+110,Delhi Engineering College 64,Civil,CET,Karnataka
+102,West Bengal School of Engineering 65,Data Science,JEE,Uttar Pradesh
+96,Madhya Pradesh National Institute of Technology 66,Electronics,JEE,West Bengal
+77,Uttar Pradesh Engineering College 67,Artificial Intelligence,CET,Bihar
+147,Andhra Pradesh National Institute of Technology 68,Data Science,CET,Delhi
+138,Telangana Engineering College 69,Mechanical,CET,Punjab
+132,Andhra Pradesh University of Technology 70,Data Science,JEE,Gujarat
+125,Haryana University of Technology 71,Electronics,CET,Karnataka
+79,Delhi Engineering College 72,Electrical,CET,West Bengal
+70,Uttar Pradesh Institute of Technology 73,Information Technology,JEE,Uttar Pradesh
+91,Assam Institute of Engineering & Technology 74,Data Science,CET,Odisha
+122,Rajasthan College of Engineering 75,Artificial Intelligence,CET,Haryana
+121,Telangana College of Engineering 76,Electronics,JEE,Haryana
+84,Karnataka School of Engineering 77,Mechanical,JEE,Uttar Pradesh
+142,Bihar Engineering College 78,Electronics,JEE,Bihar
+126,West Bengal Institute of Technology 79,Civil,JEE,Punjab
+105,Telangana College of Engineering 80,Electronics,CET,Rajasthan
+120,Karnataka College of Engineering 81,Electronics,CET,Madhya Pradesh
+131,Uttar Pradesh Institute of Engineering & Technology 82,Information Technology,JEE,Uttar Pradesh
+147,Assam College of Engineering 83,Information Technology,CET,Kerala
+113,Bihar University of Technology 84,Electrical,JEE,Chhattisgarh
+98,Haryana Institute of Technology 85,Computer Science,JEE,Assam
+137,Delhi National Institute of Technology 86,Electronics,JEE,Delhi
+94,Kerala School of Engineering 87,Data Science,CET,Karnataka
+116,Chhattisgarh National Institute of Technology 88,Civil,JEE,Odisha
+70,Rajasthan National Institute of Technology 89,Electronics,CET,Assam
+109,Odisha Institute of Technology 90,Artificial Intelligence,CET,Telangana
+95,Maharashtra College of Engineering 91,Electrical,JEE,Rajasthan
+100,Madhya Pradesh College of Engineering 92,Information Technology,CET,Assam
+109,West Bengal Engineering College 93,Mechanical,JEE,Maharashtra
+83,Haryana National Institute of Technology 94,Electrical,CET,Bihar
+102,Assam College of Engineering 95,Computer Science,CET,West Bengal
+107,Andhra Pradesh Engineering College 96,Electronics,CET,Madhya Pradesh
+128,Madhya Pradesh School of Engineering 97,Electronics,JEE,Delhi
+111,Assam School of Engineering 98,Electrical,JEE,Kerala
+115,Odisha National Institute of Technology 99,Mechanical,CET,Punjab
+123,Gujarat Institute of Engineering & Technology 100,Computer Science,CET,Rajasthan
+142,Kerala Institute of Engineering & Technology 101,Information Technology,JEE,Tamil Nadu
+70,Karnataka Institute of Technology 102,Computer Science,CET,Maharashtra
+119,Rajasthan Institute of Engineering & Technology 103,Artificial Intelligence,CET,Chhattisgarh
+74,Haryana School of Engineering 104,Artificial Intelligence,CET,Uttar Pradesh
+99,Odisha School of Engineering 105,Electrical,JEE,Andhra Pradesh
+79,West Bengal Institute of Technology 106,Mechanical,JEE,Andhra Pradesh
+136,West Bengal University of Technology 107,Information Technology,JEE,Maharashtra
+101,Bihar School of Engineering 108,Computer Science,JEE,Madhya Pradesh
+148,Telangana School of Engineering 109,Civil,JEE,Tamil Nadu
+77,Assam Engineering College 110,Electronics,CET,Madhya Pradesh
+115,Andhra Pradesh National Institute of Technology 111,Electrical,JEE,Karnataka
+141,Maharashtra Engineering College 112,Computer Science,JEE,Tamil Nadu
+83,Haryana Institute of Technology 113,Electronics,CET,Maharashtra
+88,Bihar National Institute of Technology 114,Information Technology,JEE,Telangana
+76,Bihar Institute of Engineering & Technology 115,Data Science,JEE,Odisha
+137,Telangana Institute of Engineering & Technology 116,Computer Science,JEE,Delhi
+71,Uttar Pradesh Institute of Engineering & Technology 117,Information Technology,JEE,Kerala
+129,Maharashtra School of Engineering 118,Computer Science,CET,Odisha
+72,Haryana College of Engineering 119,Data Science,JEE,Haryana
+86,Telangana University of Technology 120,Computer Science,CET,Odisha
+82,Andhra Pradesh School of Engineering 121,Data Science,CET,Uttar Pradesh
+115,Kerala College of Engineering 122,Electronics,JEE,Chhattisgarh
+118,Chhattisgarh School of Engineering 123,Information Technology,JEE,Bihar
+111,Odisha Institute of Technology 124,Information Technology,CET,Punjab
+73,Haryana School of Engineering 125,Information Technology,JEE,West Bengal
+135,Haryana Engineering College 126,Civil,JEE,Uttar Pradesh
+149,Assam School of Engineering 127,Civil,JEE,Telangana
+142,Telangana University of Technology 128,Information Technology,CET,Assam
+107,West Bengal University of Technology 129,Civil,JEE,Punjab
+133,Maharashtra School of Engineering 130,Electrical,JEE,Uttar Pradesh
+80,Uttar Pradesh College of Engineering 131,Artificial Intelligence,JEE,Chhattisgarh
+92,Chhattisgarh Institute of Engineering & Technology 132,Civil,CET,Andhra Pradesh
+121,Tamil Nadu School of Engineering 133,Computer Science,CET,Rajasthan
+133,Punjab Institute of Technology 134,Computer Science,CET,Rajasthan
+100,Odisha National Institute of Technology 135,Computer Science,JEE,Karnataka
+85,Telangana College of Engineering 136,Data Science,CET,Andhra Pradesh
+141,Karnataka Institute of Technology 137,Artificial Intelligence,JEE,Andhra Pradesh
+81,Assam Institute of Technology 138,Data Science,JEE,Haryana
+100,Chhattisgarh University of Technology 139,Data Science,JEE,West Bengal
+135,Chhattisgarh College of Engineering 140,Civil,CET,Assam
+139,Assam Institute of Engineering & Technology 141,Data Science,CET,Assam
+92,Uttar Pradesh Institute of Technology 142,Computer Science,CET,West Bengal
+146,Kerala National Institute of Technology 143,Computer Science,JEE,West Bengal
+78,Haryana University of Technology 144,Civil,JEE,Rajasthan
+81,Andhra Pradesh Institute of Technology 145,Electronics,JEE,Punjab
+120,Haryana Engineering College 146,Data Science,JEE,Andhra Pradesh
+93,Kerala School of Engineering 147,Mechanical,CET,Telangana
+132,West Bengal National Institute of Technology 148,Electronics,CET,Madhya Pradesh
+92,Karnataka College of Engineering 149,Information Technology,CET,Assam
+91,Karnataka School of Engineering 150,Computer Science,CET,Madhya Pradesh
+71,Odisha School of Engineering 151,Electrical,JEE,Maharashtra
+80,Tamil Nadu College of Engineering 152,Electrical,CET,Punjab
+80,Chhattisgarh College of Engineering 153,Computer Science,JEE,Chhattisgarh
+140,Tamil Nadu University of Technology 154,Mechanical,CET,Punjab
+107,Chhattisgarh University of Technology 155,Electronics,CET,Rajasthan
+147,Gujarat National Institute of Technology 156,Electrical,JEE,Odisha
+99,Haryana School of Engineering 157,Electronics,JEE,Assam
+100,Haryana Institute of Engineering & Technology 158,Electrical,CET,Karnataka
+127,Kerala University of Technology 159,Data Science,CET,Telangana
+117,Telangana School of Engineering 160,Data Science,CET,Uttar Pradesh
+79,Telangana Engineering College 161,Artificial Intelligence,CET,Punjab
+144,Delhi National Institute of Technology 162,Electronics,JEE,Kerala
+137,Uttar Pradesh Institute of Technology 163,Civil,JEE,Chhattisgarh
+101,Andhra Pradesh Engineering College 164,Artificial Intelligence,CET,Uttar Pradesh
+144,Punjab National Institute of Technology 165,Civil,JEE,Telangana
+148,Assam Institute of Engineering & Technology 166,Information Technology,JEE,Karnataka
+135,Telangana University of Technology 167,Information Technology,CET,Tamil Nadu
+132,Delhi College of Engineering 168,Mechanical,JEE,Tamil Nadu
+146,West Bengal National Institute of Technology 169,Civil,JEE,Rajasthan
+105,Bihar School of Engineering 170,Computer Science,CET,Telangana
+126,Haryana Institute of Technology 171,Data Science,JEE,Karnataka
+140,Karnataka Institute of Engineering & Technology 172,Mechanical,JEE,Maharashtra
+109,Telangana University of Technology 173,Computer Science,JEE,Odisha
+107,Delhi Institute of Technology 174,Electronics,JEE,Andhra Pradesh
+142,Uttar Pradesh National Institute of Technology 175,Data Science,CET,Madhya Pradesh
+81,Maharashtra University of Technology 176,Information Technology,JEE,Karnataka
+109,Gujarat University of Technology 177,Information Technology,CET,Uttar Pradesh
+149,Bihar National Institute of Technology 178,Civil,CET,Delhi
+106,Punjab National Institute of Technology 179,Computer Science,JEE,Tamil Nadu
+109,Kerala Engineering College 180,Artificial Intelligence,CET,Assam
+118,Odisha College of Engineering 181,Mechanical,JEE,West Bengal
+83,Karnataka Institute of Engineering & Technology 182,Electrical,CET,Odisha
+127,Rajasthan Institute of Technology 183,Computer Science,JEE,Delhi
+141,Chhattisgarh College of Engineering 184,Mechanical,JEE,Tamil Nadu
+119,Chhattisgarh Institute of Engineering & Technology 185,Artificial Intelligence,JEE,Uttar Pradesh
+121,Kerala School of Engineering 186,Electronics,JEE,Haryana
+79,Odisha College of Engineering 187,Computer Science,CET,Maharashtra
+129,Uttar Pradesh University of Technology 188,Information Technology,CET,Telangana
+119,Maharashtra School of Engineering 189,Data Science,JEE,Odisha
+89,West Bengal College of Engineering 190,Civil,CET,Haryana
+112,Telangana University of Technology 191,Electronics,CET,Bihar
+112,Madhya Pradesh Institute of Technology 192,Electrical,JEE,Bihar
+144,Kerala University of Technology 193,Computer Science,JEE,Gujarat
+130,Uttar Pradesh University of Technology 194,Information Technology,CET,Madhya Pradesh
+70,Telangana Institute of Engineering & Technology 195,Artificial Intelligence,JEE,Kerala
+114,Karnataka University of Technology 196,Electronics,JEE,Madhya Pradesh
+138,Telangana School of Engineering 197,Data Science,JEE,Rajasthan
+133,Punjab National Institute of Technology 198,Data Science,JEE,Madhya Pradesh
+113,Chhattisgarh National Institute of Technology 199,Artificial Intelligence,JEE,Tamil Nadu
+117,Andhra Pradesh School of Engineering 200,Civil,JEE,Tamil Nadu
+135,Delhi University of Technology 201,Electrical,CET,Tamil Nadu
+114,Uttar Pradesh National Institute of Technology 202,Information Technology,CET,Punjab
+116,Assam Institute of Engineering & Technology 203,Electronics,JEE,Punjab
+116,West Bengal Engineering College 204,Artificial Intelligence,CET,Tamil Nadu
+118,Rajasthan College of Engineering 205,Computer Science,JEE,Odisha
+142,Kerala Institute of Technology 206,Data Science,CET,Andhra Pradesh
+77,Rajasthan Institute of Engineering & Technology 207,Civil,CET,Assam
+110,Andhra Pradesh Institute of Technology 208,Civil,CET,Rajasthan
+123,Karnataka School of Engineering 209,Information Technology,CET,Haryana
+140,Punjab National Institute of Technology 210,Electrical,JEE,Telangana
+81,Kerala School of Engineering 211,Data Science,JEE,Gujarat
+76,Uttar Pradesh University of Technology 212,Data Science,JEE,Delhi
+87,Kerala Engineering College 213,Electronics,JEE,Andhra Pradesh
+76,Uttar Pradesh College of Engineering 214,Information Technology,CET,Gujarat
+145,Haryana National Institute of Technology 215,Electrical,JEE,Rajasthan
+144,Punjab Institute of Engineering & Technology 216,Computer Science,JEE,Kerala
+149,Punjab Engineering College 217,Mechanical,JEE,Delhi
+90,Madhya Pradesh University of Technology 218,Artificial Intelligence,CET,West Bengal
+108,Odisha National Institute of Technology 219,Artificial Intelligence,JEE,Madhya Pradesh
+76,Madhya Pradesh Institute of Engineering & Technology 220,Electronics,CET,Gujarat
+81,Bihar School of Engineering 221,Electronics,JEE,Uttar Pradesh
+123,Gujarat Institute of Technology 222,Electrical,JEE,Tamil Nadu
+147,Bihar University of Technology 223,Artificial Intelligence,JEE,Rajasthan
+119,Tamil Nadu Engineering College 224,Information Technology,JEE,Kerala
+84,Odisha Institute of Engineering & Technology 225,Computer Science,JEE,Maharashtra
+144,Chhattisgarh University of Technology 226,Computer Science,JEE,Chhattisgarh
+136,Karnataka Institute of Engineering & Technology 227,Artificial Intelligence,CET,Gujarat
+123,Haryana University of Technology 228,Electrical,JEE,Kerala
+93,Gujarat Institute of Technology 229,Artificial Intelligence,CET,Maharashtra
+103,Tamil Nadu Institute of Engineering & Technology 230,Electronics,JEE,Karnataka
+79,Gujarat School of Engineering 231,Civil,CET,Tamil Nadu
+81,Tamil Nadu University of Technology 232,Artificial Intelligence,JEE,Bihar
+100,Delhi National Institute of Technology 233,Mechanical,CET,Telangana
+109,West Bengal Institute of Engineering & Technology 234,Mechanical,CET,Odisha
+146,Assam Institute of Technology 235,Computer Science,CET,Rajasthan
+145,Bihar University of Technology 236,Electronics,JEE,Telangana
+143,Assam National Institute of Technology 237,Artificial Intelligence,JEE,Bihar
+105,Madhya Pradesh College of Engineering 238,Electronics,JEE,Maharashtra
+122,Delhi Institute of Technology 239,Mechanical,CET,Chhattisgarh
+145,Punjab University of Technology 240,Electrical,JEE,Bihar
+148,Punjab National Institute of Technology 241,Mechanical,CET,Telangana
+85,Tamil Nadu Engineering College 242,Information Technology,CET,Andhra Pradesh
+95,Karnataka Engineering College 243,Mechanical,CET,Madhya Pradesh
+120,Rajasthan National Institute of Technology 244,Mechanical,CET,Chhattisgarh
+147,Gujarat School of Engineering 245,Artificial Intelligence,CET,Maharashtra
+86,Chhattisgarh Institute of Technology 246,Computer Science,JEE,Uttar Pradesh
+77,Tamil Nadu School of Engineering 247,Mechanical,JEE,Rajasthan
+150,Odisha Engineering College 248,Civil,JEE,Haryana
+115,Kerala Institute of Technology 249,Computer Science,JEE,Chhattisgarh
+150,Madhya Pradesh College of Engineering 250,Electrical,CET,Bihar
+129,West Bengal Institute of Engineering & Technology 251,Artificial Intelligence,CET,Odisha
+137,Uttar Pradesh University of Technology 252,Data Science,CET,Assam
+89,Odisha Institute of Technology 253,Information Technology,CET,West Bengal
+99,Punjab Institute of Engineering & Technology 254,Artificial Intelligence,JEE,Haryana
+118,Telangana Engineering College 255,Electronics,CET,Rajasthan
+71,Bihar School of Engineering 256,Civil,JEE,Telangana
+75,Kerala National Institute of Technology 257,Electrical,CET,Bihar
+82,Bihar College of Engineering 258,Computer Science,CET,Haryana
+102,Karnataka Institute of Engineering & Technology 259,Computer Science,CET,Tamil Nadu
+145,Rajasthan National Institute of Technology 260,Electronics,JEE,Tamil Nadu
+96,Maharashtra University of Technology 261,Computer Science,CET,Delhi
+95,Haryana Institute of Technology 262,Civil,CET,Delhi
+120,Kerala Engineering College 263,Data Science,CET,Andhra Pradesh
+135,Tamil Nadu National Institute of Technology 264,Data Science,JEE,Delhi
+107,Delhi National Institute of Technology 265,Mechanical,CET,Madhya Pradesh
+94,Assam Institute of Engineering & Technology 266,Information Technology,JEE,Tamil Nadu
+117,Karnataka School of Engineering 267,Mechanical,JEE,Maharashtra
+127,Odisha Institute of Technology 268,Electrical,CET,Punjab
+115,Kerala Institute of Engineering & Technology 269,Computer Science,CET,Karnataka
+77,Rajasthan National Institute of Technology 270,Electronics,JEE,Delhi
+133,Assam Engineering College 271,Artificial Intelligence,CET,West Bengal
+82,Rajasthan Engineering College 272,Civil,JEE,Karnataka
+90,Andhra Pradesh Engineering College 273,Data Science,JEE,Maharashtra
+92,Uttar Pradesh National Institute of Technology 274,Civil,CET,Haryana
+140,Odisha University of Technology 275,Artificial Intelligence,JEE,Delhi
+74,Haryana Institute of Engineering & Technology 276,Electronics,JEE,Andhra Pradesh
+100,Andhra Pradesh University of Technology 277,Artificial Intelligence,JEE,Gujarat
+106,Kerala Institute of Engineering & Technology 278,Data Science,CET,Delhi
+111,Maharashtra School of Engineering 279,Data Science,CET,Uttar Pradesh
+135,West Bengal Institute of Technology 280,Artificial Intelligence,JEE,Delhi
+127,Rajasthan Engineering College 281,Electrical,JEE,Telangana
+111,Madhya Pradesh Institute of Technology 282,Computer Science,JEE,Uttar Pradesh
+123,Delhi Institute of Technology 283,Electrical,JEE,Karnataka
+84,Madhya Pradesh University of Technology 284,Electronics,JEE,Karnataka
+86,Kerala Institute of Technology 285,Mechanical,CET,Madhya Pradesh
+75,Odisha Institute of Technology 286,Artificial Intelligence,CET,Bihar
+128,Uttar Pradesh School of Engineering 287,Data Science,CET,Rajasthan
+70,Haryana Engineering College 288,Electrical,JEE,Delhi
+114,Gujarat University of Technology 289,Data Science,JEE,Chhattisgarh
+132,Uttar Pradesh College of Engineering 290,Mechanical,JEE,Tamil Nadu
+110,Delhi Institute of Technology 291,Artificial Intelligence,JEE,Odisha
+138,Maharashtra University of Technology 292,Civil,JEE,West Bengal
+109,Delhi Institute of Technology 293,Mechanical,CET,Tamil Nadu
+133,Tamil Nadu National Institute of Technology 294,Information Technology,JEE,Bihar
+121,Assam School of Engineering 295,Electronics,CET,Rajasthan
+79,Uttar Pradesh School of Engineering 296,Electrical,JEE,Assam
+149,Delhi Engineering College 297,Data Science,CET,Chhattisgarh
+134,Madhya Pradesh National Institute of Technology 298,Civil,CET,Haryana
+103,West Bengal Engineering College 299,Computer Science,JEE,Haryana
+80,West Bengal University of Technology 300,Artificial Intelligence,JEE,Andhra Pradesh
+142,Rajasthan College of Engineering 301,Computer Science,CET,Haryana
+141,Chhattisgarh National Institute of Technology 302,Information Technology,CET,Madhya Pradesh
+121,Andhra Pradesh Engineering College 303,Artificial Intelligence,CET,Gujarat
+127,Delhi College of Engineering 304,Artificial Intelligence,CET,Madhya Pradesh
+115,Bihar National Institute of Technology 305,Data Science,JEE,Punjab
+93,Andhra Pradesh Institute of Technology 306,Computer Science,CET,Haryana
+81,Haryana National Institute of Technology 307,Artificial Intelligence,JEE,Chhattisgarh
+147,Bihar School of Engineering 308,Computer Science,JEE,Uttar Pradesh
+137,Delhi National Institute of Technology 309,Computer Science,JEE,Kerala
+115,Chhattisgarh Engineering College 310,Data Science,JEE,Kerala
+145,Bihar Institute of Technology 311,Civil,JEE,Maharashtra
+99,Haryana National Institute of Technology 312,Electronics,JEE,Delhi
+142,Haryana Engineering College 313,Artificial Intelligence,JEE,Bihar
+86,Assam National Institute of Technology 314,Artificial Intelligence,JEE,Maharashtra
+70,Assam Engineering College 315,Electrical,JEE,Gujarat
+95,Chhattisgarh Institute of Engineering & Technology 316,Electronics,CET,West Bengal
+92,West Bengal Engineering College 317,Computer Science,CET,Tamil Nadu
+127,Punjab College of Engineering 318,Information Technology,JEE,Andhra Pradesh
+91,Tamil Nadu School of Engineering 319,Electronics,JEE,Odisha
+93,Punjab Institute of Technology 320,Mechanical,CET,Delhi
+96,West Bengal Institute of Technology 321,Information Technology,CET,Madhya Pradesh
+74,West Bengal School of Engineering 322,Information Technology,CET,Andhra Pradesh
+96,Haryana University of Technology 323,Electronics,JEE,Tamil Nadu
+141,Uttar Pradesh University of Technology 324,Electronics,JEE,Chhattisgarh
+96,Kerala National Institute of Technology 325,Computer Science,JEE,Haryana
+88,Odisha National Institute of Technology 326,Electrical,CET,Madhya Pradesh
+104,Haryana National Institute of Technology 327,Computer Science,CET,Uttar Pradesh
+102,Odisha National Institute of Technology 328,Data Science,CET,Delhi
+102,Rajasthan Institute of Engineering & Technology 329,Mechanical,CET,West Bengal
+115,Andhra Pradesh Institute of Engineering & Technology 330,Data Science,CET,Odisha
+92,Punjab Institute of Technology 331,Information Technology,CET,Chhattisgarh
+120,Kerala Institute of Engineering & Technology 332,Artificial Intelligence,JEE,Odisha
+98,Rajasthan Engineering College 333,Electrical,JEE,Rajasthan
+72,Andhra Pradesh School of Engineering 334,Information Technology,CET,Telangana
+103,Karnataka University of Technology 335,Computer Science,JEE,Assam
+79,Haryana Institute of Engineering & Technology 336,Electrical,JEE,Bihar
+104,Andhra Pradesh University of Technology 337,Electronics,JEE,Odisha
+146,Chhattisgarh Institute of Engineering & Technology 338,Electrical,JEE,Kerala
+83,Rajasthan Institute of Technology 339,Information Technology,CET,West Bengal
+71,Karnataka Engineering College 340,Electrical,CET,Gujarat
+148,Chhattisgarh University of Technology 341,Data Science,CET,Karnataka
+72,Assam College of Engineering 342,Civil,JEE,Odisha
+88,Kerala Engineering College 343,Artificial Intelligence,JEE,Rajasthan
+91,Andhra Pradesh University of Technology 344,Electronics,JEE,Bihar
+87,West Bengal Institute of Engineering & Technology 345,Electronics,CET,Tamil Nadu
+74,Assam College of Engineering 346,Electronics,JEE,Telangana
+132,Tamil Nadu Institute of Engineering & Technology 347,Information Technology,JEE,Gujarat
+79,Punjab Institute of Engineering & Technology 348,Computer Science,JEE,Delhi
+78,Andhra Pradesh Institute of Engineering & Technology 349,Civil,CET,Madhya Pradesh
+149,Madhya Pradesh College of Engineering 350,Electrical,JEE,Assam
+85,Maharashtra Institute of Technology 351,Electrical,CET,Tamil Nadu
+94,Gujarat Engineering College 352,Information Technology,CET,Odisha
+140,Chhattisgarh Institute of Engineering & Technology 353,Artificial Intelligence,JEE,Gujarat
+146,Punjab University of Technology 354,Civil,CET,Bihar
+103,Bihar Engineering College 355,Data Science,JEE,Gujarat
+105,Uttar Pradesh Institute of Engineering & Technology 356,Artificial Intelligence,JEE,Madhya Pradesh
+112,Bihar Engineering College 357,Artificial Intelligence,CET,Delhi
+101,Punjab Engineering College 358,Information Technology,JEE,Bihar
+99,Telangana Institute of Engineering & Technology 359,Electronics,JEE,Chhattisgarh
+82,Madhya Pradesh School of Engineering 360,Mechanical,JEE,Andhra Pradesh
+116,Madhya Pradesh Institute of Technology 361,Artificial Intelligence,CET,Delhi
+104,Odisha College of Engineering 362,Information Technology,JEE,Uttar Pradesh
+78,West Bengal Institute of Engineering & Technology 363,Electronics,CET,Haryana
+114,Chhattisgarh College of Engineering 364,Artificial Intelligence,CET,Odisha
+92,West Bengal University of Technology 365,Computer Science,JEE,Maharashtra
+139,Punjab School of Engineering 366,Electronics,JEE,Odisha
+94,Telangana Engineering College 367,Information Technology,JEE,Bihar
+89,Punjab Institute of Engineering & Technology 368,Mechanical,JEE,Tamil Nadu
+103,Gujarat College of Engineering 369,Data Science,JEE,Odisha
+117,Assam College of Engineering 370,Electronics,CET,Assam
+137,Assam University of Technology 371,Civil,CET,Telangana
+136,Bihar Engineering College 372,Information Technology,JEE,Haryana
+145,Tamil Nadu School of Engineering 373,Computer Science,JEE,Odisha
+107,Telangana School of Engineering 374,Computer Science,JEE,Tamil Nadu
+133,West Bengal Institute of Technology 375,Mechanical,CET,Gujarat
+129,Karnataka College of Engineering 376,Artificial Intelligence,JEE,Kerala
+147,Rajasthan College of Engineering 377,Civil,CET,Haryana
+139,Tamil Nadu School of Engineering 378,Electronics,CET,Karnataka
+127,Bihar College of Engineering 379,Computer Science,JEE,Bihar
+137,Haryana Engineering College 380,Artificial Intelligence,CET,Haryana
+96,Chhattisgarh Engineering College 381,Data Science,JEE,Rajasthan
+76,Telangana National Institute of Technology 382,Computer Science,JEE,Telangana
+126,Madhya Pradesh National Institute of Technology 383,Electrical,JEE,Assam
+122,Andhra Pradesh College of Engineering 384,Electrical,CET,Telangana
+75,Bihar School of Engineering 385,Data Science,CET,Maharashtra
+107,West Bengal Engineering College 386,Data Science,JEE,Chhattisgarh
+118,Rajasthan Institute of Engineering & Technology 387,Data Science,CET,Andhra Pradesh
+144,Delhi Institute of Technology 388,Artificial Intelligence,JEE,Delhi
+88,Delhi School of Engineering 389,Civil,CET,Maharashtra
+123,Karnataka University of Technology 390,Civil,CET,Odisha
+121,Odisha Institute of Engineering & Technology 391,Computer Science,CET,Telangana
+133,Karnataka National Institute of Technology 392,Information Technology,JEE,Kerala
+77,Assam Institute of Engineering & Technology 393,Computer Science,CET,Haryana
+95,Telangana Engineering College 394,Artificial Intelligence,JEE,Assam
+150,Telangana College of Engineering 395,Computer Science,CET,Madhya Pradesh
+141,Bihar Institute of Engineering & Technology 396,Information Technology,JEE,Telangana
+81,Chhattisgarh Engineering College 397,Electrical,CET,Madhya Pradesh
+112,Rajasthan Institute of Engineering & Technology 398,Artificial Intelligence,CET,Delhi
+96,Rajasthan School of Engineering 399,Mechanical,JEE,Madhya Pradesh
+136,Odisha Institute of Technology 400,Electrical,CET,Gujarat
+124,Assam University of Technology 401,Data Science,CET,Telangana
+144,Haryana University of Technology 402,Civil,CET,West Bengal
+122,Delhi College of Engineering 403,Computer Science,CET,West Bengal
+111,Haryana College of Engineering 404,Electronics,JEE,Maharashtra
+109,Gujarat School of Engineering 405,Electronics,JEE,Madhya Pradesh
+126,West Bengal Institute of Engineering & Technology 406,Mechanical,CET,Andhra Pradesh
+131,Chhattisgarh Engineering College 407,Electronics,CET,Telangana
+94,Chhattisgarh College of Engineering 408,Information Technology,CET,Rajasthan
+149,Maharashtra School of Engineering 409,Computer Science,JEE,Delhi
+82,Gujarat Institute of Engineering & Technology 410,Computer Science,CET,Odisha
+105,Tamil Nadu College of Engineering 411,Mechanical,CET,Andhra Pradesh
+116,Uttar Pradesh Institute of Technology 412,Information Technology,JEE,Telangana
+135,Gujarat School of Engineering 413,Artificial Intelligence,CET,Kerala
+146,Tamil Nadu University of Technology 414,Civil,CET,Andhra Pradesh
+131,Chhattisgarh Engineering College 415,Computer Science,CET,Maharashtra
+82,Tamil Nadu School of Engineering 416,Electrical,JEE,Andhra Pradesh
+109,Maharashtra Engineering College 417,Data Science,JEE,Delhi
+90,Chhattisgarh School of Engineering 418,Data Science,JEE,Tamil Nadu
+148,Madhya Pradesh Engineering College 419,Electrical,CET,Telangana
+98,Kerala College of Engineering 420,Electronics,JEE,Telangana
+87,West Bengal University of Technology 421,Computer Science,JEE,Haryana
+70,Bihar School of Engineering 422,Mechanical,CET,Madhya Pradesh
+83,Delhi Engineering College 423,Electrical,CET,Chhattisgarh
+106,Odisha University of Technology 424,Civil,CET,Kerala
+133,Telangana College of Engineering 425,Electronics,JEE,Telangana
+128,Andhra Pradesh Engineering College 426,Artificial Intelligence,JEE,Tamil Nadu
+95,Bihar National Institute of Technology 427,Electrical,CET,Haryana
+101,Maharashtra Institute of Engineering & Technology 428,Artificial Intelligence,CET,Andhra Pradesh
+70,Haryana College of Engineering 429,Electrical,CET,Odisha
+129,Telangana Institute of Technology 430,Artificial Intelligence,JEE,Karnataka
+148,Haryana National Institute of Technology 431,Computer Science,JEE,Punjab
+131,Delhi National Institute of Technology 432,Artificial Intelligence,JEE,Haryana
+133,West Bengal National Institute of Technology 433,Electrical,CET,Delhi
+144,Tamil Nadu University of Technology 434,Mechanical,JEE,Odisha
+121,Uttar Pradesh Institute of Technology 435,Information Technology,CET,Uttar Pradesh
+143,Assam University of Technology 436,Data Science,JEE,Chhattisgarh
+145,Delhi University of Technology 437,Information Technology,JEE,Rajasthan
+90,Uttar Pradesh Engineering College 438,Civil,JEE,Chhattisgarh
+128,Maharashtra National Institute of Technology 439,Data Science,JEE,Telangana
+87,Punjab School of Engineering 440,Mechanical,JEE,Uttar Pradesh
+86,Odisha University of Technology 441,Artificial Intelligence,JEE,West Bengal
+80,Assam School of Engineering 442,Electronics,CET,Karnataka
+112,Chhattisgarh National Institute of Technology 443,Information Technology,JEE,Rajasthan
+115,Bihar Engineering College 444,Electrical,CET,West Bengal
+144,Maharashtra Institute of Engineering & Technology 445,Data Science,CET,Karnataka
+89,Delhi University of Technology 446,Computer Science,CET,West Bengal
+93,Karnataka University of Technology 447,Electronics,CET,Andhra Pradesh
+90,Gujarat Engineering College 448,Computer Science,JEE,Delhi
+75,Rajasthan School of Engineering 449,Civil,JEE,Uttar Pradesh
+111,Maharashtra University of Technology 450,Civil,CET,Chhattisgarh
+93,Andhra Pradesh Institute of Technology 451,Electrical,JEE,Tamil Nadu
+119,Maharashtra College of Engineering 452,Computer Science,CET,Andhra Pradesh
+88,Gujarat National Institute of Technology 453,Data Science,CET,Maharashtra
+72,Gujarat Institute of Technology 454,Mechanical,CET,Gujarat
+85,Chhattisgarh University of Technology 455,Computer Science,JEE,Gujarat
+138,Assam University of Technology 456,Information Technology,CET,Tamil Nadu
+86,Assam School of Engineering 457,Electrical,JEE,Chhattisgarh
+135,Odisha College of Engineering 458,Information Technology,CET,Haryana
+95,Kerala University of Technology 459,Mechanical,JEE,Andhra Pradesh
+80,Odisha Institute of Engineering & Technology 460,Artificial Intelligence,CET,Gujarat
+138,Bihar National Institute of Technology 461,Artificial Intelligence,JEE,Uttar Pradesh
+146,Telangana National Institute of Technology 462,Electrical,JEE,Madhya Pradesh
+81,Gujarat Engineering College 463,Data Science,JEE,Andhra Pradesh
+88,Madhya Pradesh National Institute of Technology 464,Electrical,CET,Telangana
+105,Kerala Institute of Engineering & Technology 465,Data Science,JEE,Assam
+150,West Bengal College of Engineering 466,Mechanical,JEE,Telangana
+127,West Bengal Institute of Engineering & Technology 467,Civil,CET,Andhra Pradesh
+123,West Bengal Engineering College 468,Electrical,CET,Tamil Nadu
+106,Andhra Pradesh Institute of Engineering & Technology 469,Data Science,JEE,Haryana
+122,Rajasthan Institute of Engineering & Technology 470,Mechanical,CET,Odisha
+126,Kerala National Institute of Technology 471,Electrical,CET,Uttar Pradesh
+150,Chhattisgarh University of Technology 472,Information Technology,CET,Odisha
+140,West Bengal College of Engineering 473,Artificial Intelligence,JEE,Gujarat
+96,Bihar National Institute of Technology 474,Computer Science,CET,Bihar
+110,Odisha Engineering College 475,Information Technology,JEE,Telangana
+142,Karnataka School of Engineering 476,Data Science,JEE,Assam
+137,Punjab School of Engineering 477,Information Technology,JEE,West Bengal
+118,Haryana Institute of Technology 478,Data Science,JEE,Haryana
+96,West Bengal Institute of Engineering & Technology 479,Electrical,JEE,Karnataka
+117,Andhra Pradesh Institute of Technology 480,Computer Science,CET,Chhattisgarh
+144,Haryana Institute of Technology 481,Electrical,JEE,Assam
+102,Rajasthan Institute of Engineering & Technology 482,Data Science,JEE,Telangana
+90,Karnataka College of Engineering 483,Electrical,JEE,Odisha
+131,Karnataka College of Engineering 484,Mechanical,CET,Odisha
+124,Rajasthan University of Technology 485,Electrical,JEE,Rajasthan
+132,Odisha University of Technology 486,Electronics,CET,Maharashtra
+131,Assam Institute of Engineering & Technology 487,Civil,CET,Gujarat
+150,Assam University of Technology 488,Electrical,CET,Delhi
+134,Assam National Institute of Technology 489,Mechanical,CET,Rajasthan
+142,Chhattisgarh University of Technology 490,Artificial Intelligence,CET,Delhi
+128,Andhra Pradesh Institute of Engineering & Technology 491,Electronics,JEE,Gujarat
+72,Karnataka School of Engineering 492,Electronics,JEE,Madhya Pradesh
+79,Kerala Engineering College 493,Data Science,CET,Haryana
+115,Maharashtra School of Engineering 494,Data Science,JEE,Gujarat
+105,Tamil Nadu College of Engineering 495,Electrical,CET,Madhya Pradesh
+107,Andhra Pradesh University of Technology 496,Civil,CET,Gujarat
+82,Haryana Engineering College 497,Computer Science,CET,Tamil Nadu
+128,Punjab School of Engineering 498,Artificial Intelligence,CET,Uttar Pradesh
+103,Kerala Institute of Technology 499,Information Technology,JEE,Punjab
+107,Assam National Institute of Technology 500,Computer Science,CET,Maharashtra

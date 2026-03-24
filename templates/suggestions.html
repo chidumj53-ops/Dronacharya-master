@@ -1,0 +1,68 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Suggestions
+{% endblock %}
+
+{% block main %}
+
+<h1 style="text-align:center; margin-top:20px;">Best College Suggestions</h1>
+
+<br>
+
+<!-- STATE SEARCH -->
+<div style="text-align:center; margin-bottom:20px;">
+    <form method="POST">
+        <input type="text" name="state" placeholder="Enter State (Example: Karnataka)"
+        style="padding:8px; width:250px;">
+
+        <button type="submit" style="padding:8px 15px;">
+            Search
+        </button>
+    </form>
+</div>
+
+
+<div class="m-5">
+    <table border="1" width="100%" cellpadding="10"
+    style="text-align:center; border-collapse: collapse;">
+
+        <thead style="background: linear-gradient(to right, #6a11cb, #2575fc); color:white;">
+            <tr>
+                <th>Cutoff</th>
+                <th>Institute Name</th>
+                <th>Branch</th>
+                <th>Exam</th>
+                <th>State</th>
+                <th>More</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {% if clg_list %}
+            {% for row in clg_list %}
+            <tr>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[2] }}</td>
+                <td>{{ row[3] }}</td>
+                <td>{{ row[4] }}</td>
+                <td>{{ row[5] }}</td>
+
+                <td>
+                    <a href="https://www.google.com/search?q={{ row[2] }}" target="_blank">
+                        Search
+                    </a>
+                </td>
+            </tr>
+            {% endfor %}
+        {% else %}
+            <tr>
+                <td colspan="6">No colleges found.</td>
+            </tr>
+        {% endif %}
+        </tbody>
+
+    </table>
+</div>
+
+{% endblock %}
